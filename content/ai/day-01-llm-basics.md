@@ -76,3 +76,10 @@ Mathematically: `p_i = exp(z_i / T) / Σ exp(z_j / T)`. As T → 0 this approach
 ## How to say it in the interview
 
 > "The model is stateless and reads tokens, so context is a budget: I'll send the system prompt, a summary of earlier turns and the top retrieved chunks rather than the whole history. Extraction calls run at temperature 0 with a JSON schema, and the chat replies run around 0.7 and stream to the client to keep perceived latency low."
+
+## Further reading
+
+- [Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE): Andrej Karpathy builds BPE from scratch. The best way to really understand tokens.
+- [Context windows](https://platform.claude.com/docs/en/build-with-claude/context-windows): Claude docs: how the context window fills up across turns and tool calls.
+- [How to generate text](https://huggingface.co/blog/how-to-generate): Hugging Face: greedy, beam search, temperature, top-k and top-p, with examples.
+- [Lost in the Middle](https://arxiv.org/abs/2307.03172): The paper showing models recall the middle of long contexts less well.

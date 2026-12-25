@@ -127,3 +127,10 @@ For each one, use the pattern **options → trade-offs → choice → why**:
 ## Practice for today
 
 Run the framework on **"design a URL shortener"** for 20 minutes on paper, just steps 1–4. You'll do the full version on Day 10 (case study) and redo it on Day 14.
+
+## Further reading
+
+- [System Design Delivery Framework](https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery): Hello Interview's step-by-step version of this structure, with time budgets.
+- [Back-of-the-envelope calculations](https://github.com/donnemartin/system-design-primer#back-of-the-envelope-calculations): System Design Primer: estimation tables and powers of two.
+- [Latency Numbers Every Programmer Should Know](https://gist.github.com/jboner/2841832): The classic latency table behind the estimates above.
+- [Designing Data-Intensive Applications](https://dataintensive.net/): Martin Kleppmann's book: the best single deep reference for the whole design track.

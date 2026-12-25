@@ -110,3 +110,8 @@ for (int x : nums) {
 1. Cover the "core idea" lines and say each one from memory.
 2. Re-solve the hardest problem of the week cold, timed (Minimum Window Substring is a good one).
 3. Add one new trap you hit this week.
+
+## Further reading
+
+- [NeetCode 150](https://neetcode.io/practice/practice/neetcode150): Problems grouped by pattern, with free video solutions.
+- [Striver's A2Z DSA sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/): C++ explanations from brute force to optimal, by topic.

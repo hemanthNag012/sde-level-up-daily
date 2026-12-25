@@ -110,3 +110,10 @@ Caches cost money, because memory is expensive. When large values fill it up, on
 ## How to say it in the interview
 
 > "Reads dominate, so I'll put Redis in front of the database with cache-aside: on a miss, read from the DB and populate with a TTL, and on writes, update the DB and delete the key. I'll add jittered TTLs against avalanches and single-flight refresh on hot keys against stampedes. If Redis goes down, the app falls back to the DB behind a circuit breaker."
+
+## Further reading
+
+- [Caching Best Practices](https://aws.amazon.com/caching/best-practices/): AWS: lazy loading vs write-through, TTLs, thundering herds.
+- [Key eviction](https://redis.io/docs/latest/develop/reference/eviction/): Redis docs: every maxmemory-policy and how its approximate LRU/LFU works.
+- [Cache](https://github.com/donnemartin/system-design-primer#cache): System Design Primer: caching layers and update strategies.
+- [Latency Numbers Every Programmer Should Know](https://gist.github.com/jboner/2841832): Why memory beats disk and network by orders of magnitude.

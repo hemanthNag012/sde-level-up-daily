@@ -121,3 +121,11 @@ Each layer scales differently:
 ## How to say it in the interview
 
 > "I'll keep the app tier stateless, with sessions in signed tokens or Redis and files in object storage, so it can scale horizontally behind an L7 load balancer with health checks. The database I'll scale vertically first, add read replicas for the read-heavy path, and shard only when write volume demands it."
+
+## Further reading
+
+- [Load balancer](https://github.com/donnemartin/system-design-primer#load-balancer): System Design Primer: L4 vs L7, active-passive vs active-active.
+- [Horizontal scaling](https://github.com/donnemartin/system-design-primer#horizontal-scaling): System Design Primer: scaling out and its drawbacks.
+- [The Twelve-Factor App: Processes](https://12factor.net/processes): Why app processes should be stateless and share-nothing.
+- [Load Balancing at the Frontend](https://sre.google/sre-book/load-balancing-frontend/): Google SRE book: DNS and edge load balancing at Google scale.
+- [Load Balancing in the Datacenter](https://sre.google/sre-book/load-balancing-datacenter/): Google SRE book: health checks, subsetting and balancing policies.

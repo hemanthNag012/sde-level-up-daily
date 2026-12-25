@@ -99,3 +99,11 @@ Example schema for the classifier:
 ## How to say it in the interview
 
 > "The triage step uses a versioned prompt with four diverse few-shot examples and returns schema-enforced JSON with an enum category and a confidence. The service validates the output, retries once with the validation error, and routes to a human queue on failure or low confidence. Prompts live in the repo and are regression-tested against a golden set on every change."
+
+## Further reading
+
+- [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices): Claude docs: examples, XML tags, clear instructions.
+- [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs): Claude docs: schema-enforced JSON output.
+- [JSON Schema reference](https://json-schema.org/understanding-json-schema/): How to write the schemas you pass to structured output.
+- [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165): The GPT-3 paper that introduced in-context few-shot learning.
+- [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903): The paper showing step-by-step reasoning improves multi-step accuracy.

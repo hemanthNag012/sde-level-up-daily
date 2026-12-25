@@ -86,3 +86,9 @@ Scanning every vector is O(N · d). Fine for thousands, too slow for millions. V
 ## How to say it in the interview
 
 > "I'll embed document chunks with one model, normalize the vectors and store them with metadata in a vector index, so retrieval is a top-k dot-product search via HNSW. Because embeddings miss exact identifiers like claim numbers, I'll combine it with BM25 keyword search and rerank the merged results."
+
+## Further reading
+
+- [The Illustrated Word2vec](https://jalammar.github.io/illustrated-word2vec/): Jay Alammar's visual intro to why embeddings capture meaning.
+- [Sentence-BERT](https://arxiv.org/abs/1908.10084): The paper behind modern sentence embeddings compared with cosine similarity.
+- [MTEB Leaderboard](https://huggingface.co/spaces/mteb/leaderboard): Benchmark for comparing embedding models on retrieval and other tasks.

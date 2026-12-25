@@ -104,3 +104,11 @@ flowchart TD
 ## How to say it in the interview
 
 > "Appointments need cross-row invariants, like no double booking, so the system of record is PostgreSQL, with a composite index on (provider_id, slot_start) that also serves the availability range query. The audit event stream is append-heavy and only read by key and time, so it goes to a wide-column store. That's an LSM engine, which makes the sequential writes cheap."
+
+## Further reading
+
+- [Use The Index, Luke](https://use-the-index-luke.com/): Free book on how B-tree indexes really work, including composite index order.
+- [PostgreSQL: Indexes](https://www.postgresql.org/docs/current/indexes.html): Official docs: index types, multicolumn indexes, EXPLAIN.
+- [RocksDB Overview](https://github.com/facebook/rocksdb/wiki/RocksDB-Overview): How a production LSM engine handles memtables, SSTables and compaction.
+- [SQL or NoSQL](https://github.com/donnemartin/system-design-primer#sql-or-nosql): System Design Primer: comparison and the different NoSQL families.
+- [Designing Data-Intensive Applications](https://dataintensive.net/): Chapter 3 is the definitive explanation of B-trees vs LSM trees.

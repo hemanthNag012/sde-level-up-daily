@@ -113,3 +113,11 @@ Build a **golden set** of real questions with known answers and source documents
 > "Offline, I parse documents, chunk them on headings at around 500 tokens with overlap, embed them and store vectors with metadata, including permissions. Online, I rewrite the question, run hybrid vector and keyword retrieval filtered by the user's permissions, rerank to the top 5, and generate with instructions to answer only from the sources and cite them. I evaluate retrieval recall and answer faithfulness separately against a golden set."
 
 You'll design a full version of this, a RAG assistant over medical documents, on Day 31.
+
+## Further reading
+
+- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401): The original RAG paper (Lewis et al., 2020).
+- [Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval): Anthropic: adding chunk context plus hybrid search and reranking to cut retrieval failures.
+- [Retrieval Augmented Generation series](https://www.pinecone.io/learn/series/rag/): Pinecone: practical guides to chunking, hybrid search and reranking.
+- [Ragas](https://docs.ragas.io/): An open-source framework for measuring faithfulness, relevance and retrieval quality.
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/): Security risks including prompt injection and data leakage in RAG.

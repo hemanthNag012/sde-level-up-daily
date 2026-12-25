@@ -94,3 +94,11 @@ flowchart LR
 ## How to say it in the interview
 
 > "I'll shard by user_id using consistent hashing with virtual nodes, so adding capacity moves only about 1/N of keys. Each shard is a leader with two followers across availability zones, with semi-synchronous replication so failover doesn't lose acknowledged writes. Read-after-write for a user's own profile goes to the leader, and everything else reads from followers."
+
+## Further reading
+
+- [Amazon's Dynamo](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html): Werner Vogels on the paper that popularised consistent hashing, quorums and leaderless replication.
+- [Consistent Hashing](https://tom-e-white.com/2007/11/consistent-hashing.html): Tom White's short, illustrated explanation, with virtual nodes and code.
+- [Sharding](https://github.com/donnemartin/system-design-primer#sharding): System Design Primer: strategies and drawbacks.
+- [Master-slave replication](https://github.com/donnemartin/system-design-primer#master-slave-replication): System Design Primer: leader-follower and multi-leader trade-offs.
+- [Designing Data-Intensive Applications](https://dataintensive.net/): Chapters 5 and 6 cover replication and partitioning in depth.
