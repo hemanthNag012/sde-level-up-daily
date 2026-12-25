@@ -9,6 +9,13 @@ solution: solutions/day-06-daily-temperatures.cpp
 time: O(n)
 space: O(n)
 summary: One sentence on the core idea.
+tags: ["Monotonic stack", "Array"]   # pattern + data structures
+practice:                             # 3 trickier problems on the same pattern
+  - title: "Next Greater Element II"
+    url: https://leetcode.com/problems/next-greater-element-ii/
+    difficulty: Medium
+    tags: ["Monotonic stack", "Circular array"]
+    twist: "One line on what makes it harder (shown behind a Show hint button)."
 # draft: true       # uncomment to keep it off the site
 ---
 

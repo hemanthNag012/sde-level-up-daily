@@ -9,6 +9,23 @@ solution: solutions/day-01-group-anagrams.cpp
 time: O(n · k)
 space: O(n · k)
 summary: Give every word a "canonical key" that's identical for all its anagrams, then bucket by key.
+tags: ["Hash map", "String", "Array"]
+practice:
+  - title: "Determine if Two Strings Are Close"
+    url: https://leetcode.com/problems/determine-if-two-strings-are-close/
+    difficulty: Medium
+    tags: ["Hash map", "String", "Sorting"]
+    twist: "The canonical key is two parts: the same set of letters, and the same multiset of frequencies."
+  - title: "Find Duplicate File in System"
+    url: https://leetcode.com/problems/find-duplicate-file-in-system/
+    difficulty: Medium
+    tags: ["Hash map", "String"]
+    twist: "Parse the paths, key by file content, and keep only groups with more than one file."
+  - title: "Find Duplicate Subtrees"
+    url: https://leetcode.com/problems/find-duplicate-subtrees/
+    difficulty: Medium
+    tags: ["Hash map", "Binary tree", "DFS"]
+    twist: "The canonical key is a serialization of each subtree, built bottom-up."
 ---
 
 ## The problem in one line

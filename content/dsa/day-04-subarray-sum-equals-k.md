@@ -9,6 +9,23 @@ solution: solutions/day-04-subarray-sum-equals-k.cpp
 time: O(n)
 space: O(n)
 summary: A subarray sum is a difference of two prefix sums. Count how many earlier prefixes equal (current − k). It's Two Sum on prefixes.
+tags: ["Prefix sum", "Hash map", "Array"]
+practice:
+  - title: "Continuous Subarray Sum"
+    url: https://leetcode.com/problems/continuous-subarray-sum/
+    difficulty: Medium
+    tags: ["Prefix sum", "Hash map", "Math"]
+    twist: "Store the first index of each prefix mod k. Length must be at least 2, so store and don't overwrite."
+  - title: "Subarray Sums Divisible by K"
+    url: https://leetcode.com/problems/subarray-sums-divisible-by-k/
+    difficulty: Medium
+    tags: ["Prefix sum", "Hash map", "Math"]
+    twist: "Negative remainders: normalise with ((p % k) + k) % k."
+  - title: "Count Number of Nice Subarrays"
+    url: https://leetcode.com/problems/count-number-of-nice-subarrays/
+    difficulty: Medium
+    tags: ["Prefix sum", "Hash map", "Sliding window"]
+    twist: "Map odd to 1 and even to 0 and it becomes Subarray Sum Equals K. It's also solvable with atMost."
 ---
 
 ## The problem in one line

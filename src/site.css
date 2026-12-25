@@ -80,7 +80,7 @@ footer { max-width: 1120px; margin: 0 auto; padding: 1.5rem 1rem 2.5rem; color: 
 .lede { font-size: 1.1rem; color: var(--muted); max-width: 70ch; margin: .2em 0 1em; }
 .button { display: inline-block; margin-left: .3rem; padding: .3rem .8rem; border-radius: 999px; background: var(--accent); color: #fff; font-size: .95rem; font-weight: 600; }
 .button:hover { text-decoration: none; filter: brightness(1.08); }
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75rem; margin-top: 1rem; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .75rem; margin-top: 1rem; }
 .stat { border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem 1rem; background: var(--bg-soft); }
 .stat b { display: block; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
 .stat span { color: var(--muted); font-size: .9rem; }
@@ -186,3 +186,14 @@ pre.mermaid svg { max-width: 100%; height: auto; }
   .top nav a { padding: .3rem .5rem; font-size: .85rem; white-space: nowrap; }
   h1 { font-size: 1.6rem; }
 }
+
+/* tags + practice */
+.badge.tag { font-weight: 500; }
+.badge.pattern { color: var(--fg); }
+td.tags { line-height: 1.9; }
+table.practice details summary { cursor: pointer; color: var(--accent); font-size: .88rem; white-space: nowrap; }
+table.practice details[open] summary { margin-bottom: .3rem; }
+table.practice td:last-child { min-width: 14rem; }
+ul.sub { list-style: none; padding: .3rem 0 0 1rem; margin: 0; font-size: .92rem; }
+ul.sub li { padding: .15rem 0; border: 0; }
+ul.sub li::before { content: "↳ "; color: var(--muted); }

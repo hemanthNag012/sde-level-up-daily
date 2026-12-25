@@ -28,7 +28,7 @@ You can do all of this in the GitHub web editor (**Add file → Create new file*
 
 1. **Solution:** copy `templates/solution.cpp` to `solutions/day-06-daily-temperatures.cpp` and write the code.
 2. **Test:** copy `templates/solution.test.cpp` to `tests/day-06-daily-temperatures.test.cpp` and add a few `assert`s.
-3. **Write-up:** copy `templates/dsa.md` to `content/dsa/day-06-daily-temperatures.md`. Fill in the front matter and sections. The line `@solution` pulls in the C++ file, so the page always shows the exact code that passed the tests.
+3. **Write-up:** copy `templates/dsa.md` to `content/dsa/day-06-daily-temperatures.md`. Fill in the front matter (including `tags`, plus 3 trickier `practice` problems with hints) and the sections. The line `@solution` pulls in the C++ file, so the page always shows the exact code that passed the tests.
 4. **Notes:** copy `templates/note.md` to `content/design/day-06-<topic>.md` or `content/ai/day-06-<topic>.md`.
 5. Commit to `main`. In about a minute the site updates, and that day turns green on the progress grid.
 

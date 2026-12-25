@@ -9,6 +9,23 @@ solution: solutions/day-02-3sum.cpp
 time: O(n²)
 space: O(1) extra (besides sorting)
 summary: Sort, fix one number, then solve Two Sum on the sorted rest with two pointers, skipping duplicates as you go.
+tags: ["Two pointers", "Array", "Sorting"]
+practice:
+  - title: "3Sum Closest"
+    url: https://leetcode.com/problems/3sum-closest/
+    difficulty: Medium
+    tags: ["Two pointers", "Sorting"]
+    twist: "Same loop, but you track the minimum distance to the target instead of exact matches."
+  - title: "4Sum"
+    url: https://leetcode.com/problems/4sum/
+    difficulty: Medium
+    tags: ["Two pointers", "Sorting"]
+    twist: "One more fixed index with duplicate skipping at both levels, and the sum overflows int, so use long long."
+  - title: "3Sum With Multiplicity"
+    url: https://leetcode.com/problems/3sum-with-multiplicity/
+    difficulty: Medium
+    tags: ["Two pointers", "Hash map", "Counting"]
+    twist: "Count triplets instead of listing them: handle equal values with combinations, and answer modulo 10⁹+7."
 ---
 
 ## The problem in one line

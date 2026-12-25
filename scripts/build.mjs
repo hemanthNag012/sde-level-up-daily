@@ -109,6 +109,9 @@ function loadDir(dir, kind) {
       const { data, content } = matter(read(file));
       if (!data.day || !data.title) fail(`${file} needs "day" and "title" in its front matter`);
       if (data.draft) return null;
+      for (const q of data.practice || []) {
+        if (!q.title || !safeHref(q.url || "") || !/^https?:/i.test(q.url)) fail(`${file}: every practice item needs a title and an https url`);
+      }
       return { ...data, kind, slug: f.replace(/\.md$/, ""), file, html: renderBody(content, data, file) };
     })
     .filter(Boolean)
@@ -163,6 +166,10 @@ ${body}
 }
 
 const diffBadge = (d) => (d ? `<span class="badge diff-${esc(String(d).toLowerCase())}">${esc(d)}</span>` : "");
+const tagBadges = (tags = [], skip = "") =>
+  tags.filter((t) => t !== skip).map((t) => `<span class="badge tag">${esc(t)}</span>`).join(" ");
+const allPractice = () =>
+  dsa.flatMap((e) => (e.practice || []).map((q) => ({ ...q, day: e.day, parent: e })));
 const kindBadge = (k) => `<span class="badge kind-${k}">${KIND[k]}</span>`;
 const fmtDate = (iso) =>
   new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
@@ -218,7 +225,7 @@ function homePage() {
   <p class="eyebrow">${esc(plan.title)}</p>
   <h1 id="today-title">45 days, one pattern at a time</h1>
   <p id="today-line" class="lede">Day 1 is ${fmtDate(plan.start)}. Each day: two DSA problems in C++, one system design topic, one AI topic.</p>
-  <div class="stats">${stat(dsa.length, "DSA problems")}${stat(design.length, "design notes")}${stat(ai.length, "AI notes")}${stat(`${doneDays}/${total}`, "days written up")}</div>
+  <div class="stats">${stat(dsa.length, "DSA problems")}${stat(allPractice().length, "practice problems")}${stat(design.length, "design notes")}${stat(ai.length, "AI notes")}${stat(`${doneDays}/${total}`, "days written up")}</div>
 </section>
 <section>
   <h2>The 45 days</h2>
@@ -241,7 +248,7 @@ function homePage() {
 function dsaIndex() {
   const rows = dsa
     .map(
-      (e) => `<tr><td class="num">${e.day}</td><td><a href="${e.slug}.html">${esc(e.title)}</a></td><td>${esc(e.pattern || "")}</td><td>${diffBadge(e.difficulty)}</td><td class="mono">${esc(e.time || "")}</td><td class="mono">${esc(e.space || "")}</td></tr>`
+      (e) => `<tr><td class="num">${e.day}</td><td><a href="${e.slug}.html">${esc(e.title)}</a></td><td>${esc(e.pattern || "")}</td><td class="tags">${tagBadges(e.tags, e.pattern)}</td><td>${diffBadge(e.difficulty)}</td><td class="mono">${esc(e.time || "")}</td><td class="mono">${esc(e.space || "")}</td></tr>`
     )
     .join("");
   return page({
@@ -249,7 +256,11 @@ function dsaIndex() {
     depth: 1,
     nav: "dsa",
     body: `<h1>DSA solutions</h1><p class="lede">Every problem in C++, with why the approach works, a dry run and the trade-offs. Each solution is compiled and tested on every push.</p>
-<div class="table-wrap"><table class="index"><thead><tr><th>Day</th><th>Problem</th><th>Pattern</th><th>Level</th><th>Time</th><th>Space</th></tr></thead><tbody>${rows}</tbody></table></div>`,
+<div class="table-wrap"><table class="index"><thead><tr><th>Day</th><th>Problem</th><th>Pattern</th><th>Tags</th><th>Level</th><th>Time</th><th>Space</th></tr></thead><tbody>${rows}</tbody></table></div>
+<h2>Practice problems</h2><p class="muted">Three trickier problems for every problem above, to prove you own the pattern. The hints are on each problem's page.</p>
+<div class="table-wrap"><table class="index"><thead><tr><th>Day</th><th>Problem</th><th>Builds on</th><th>Tags</th><th>Level</th></tr></thead><tbody>${allPractice()
+      .map((q) => `<tr><td class="num">${q.day}</td><td><a href="${esc(q.url)}" rel="noopener noreferrer" target="_blank">${esc(q.title)} ↗</a></td><td><a href="${q.parent.slug}.html">${esc(q.parent.title)}</a></td><td class="tags">${tagBadges(q.tags)}</td><td>${diffBadge(q.difficulty)}</td></tr>`)
+      .join("")}</tbody></table></div>`,
   });
 }
 
@@ -276,14 +287,25 @@ function entryPage(e, list, i) {
   const meta = [
     `<a href="../day/${pad(e.day)}.html">Day ${e.day}</a>`,
     kindBadge(e.kind),
-    e.pattern ? `<span class="badge">${esc(e.pattern)}</span>` : "",
+    e.pattern ? `<span class="badge pattern">${esc(e.pattern)}</span>` : "",
+    tagBadges(e.tags, e.pattern),
     diffBadge(e.difficulty),
     e.time ? `<span class="badge mono">Time ${esc(e.time)}</span>` : "",
     e.space ? `<span class="badge mono">Space ${esc(e.space)}</span>` : "",
     e.leetcode && safeHref(e.leetcode) ? `<a class="badge link" href="${esc(e.leetcode)}" rel="noopener noreferrer" target="_blank">Open on LeetCode ↗</a>` : "",
   ].join(" ");
-  const toc = [...e.html.matchAll(/<h2[^>]*>(.*?)<\/h2>/g)].map((m) => m[1]);
   let html = e.html;
+  if (e.practice?.length) {
+    const rows = e.practice
+      .map(
+        (q, j) => `<tr><td class="num">${j + 1}</td><td><a href="${esc(q.url)}" rel="noopener noreferrer" target="_blank">${esc(q.title)} ↗</a></td><td>${diffBadge(q.difficulty)}</td><td class="tags">${tagBadges(q.tags)}</td><td>${
+          q.twist ? `<details><summary>Show hint</summary>${esc(q.twist)}</details>` : ""
+        }</td></tr>`
+      )
+      .join("");
+    html += `<h2>Practice next: ${e.practice.length} trickier problems</h2><p>Same pattern, with a twist. Try each one cold, timed at 25 minutes, before opening the hint.</p><div class="table-wrap"><table class="practice"><thead><tr><th>#</th><th>Problem</th><th>Level</th><th>Tags</th><th>Hint</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  }
+  const toc = [...html.matchAll(/<h2[^>]*>(.*?)<\/h2>/g)].map((m) => m[1]);
   let k = 0;
   html = html.replace(/<h2>/g, () => `<h2 id="s${++k}">`);
   const tocHtml = toc.length > 2 ? `<aside class="toc"><b>On this page</b><ol>${toc.map((t, j) => `<li><a href="#s${j + 1}">${t}</a></li>`).join("")}</ol></aside>` : "";
@@ -301,7 +323,16 @@ function dayPage(b) {
   const d = b.plan;
   const items = (list, label, planned) =>
     `<section class="day-block"><h2>${label}</h2><p class="planned">${planned}</p>${
-      list.length ? `<ul class="list">${list.map((e) => `<li><a href="${entryHref(e, 1)}">${esc(e.title)}</a> ${diffBadge(e.difficulty)}</li>`).join("")}</ul>` : `<p class="muted">Not written up yet.</p>`
+      list.length ? `<ul class="list">${list
+            .map(
+              (e) =>
+                `<li><a href="${entryHref(e, 1)}">${esc(e.title)}</a> ${diffBadge(e.difficulty)}${
+                  e.practice?.length
+                    ? `<ul class="sub">${e.practice.map((q) => `<li><a href="${esc(q.url)}" rel="noopener noreferrer" target="_blank">${esc(q.title)} ↗</a> ${diffBadge(q.difficulty)}</li>`).join("")}</ul>`
+                    : ""
+                }</li>`
+            )
+            .join("")}</ul>` : `<p class="muted">Not written up yet.</p>`
     }</section>`;
   const problems = d.problems.length ? d.problems.map((p) => `<a href="${esc(p.url)}" rel="noopener noreferrer" target="_blank">${esc(p.title)}</a>`).join(", ") : esc(d.dsa);
   const flags = [d.review ? `<span class="badge kind-review">Review day</span>` : "", d.checkpoint ? `<span class="badge kind-checkpoint">Checkpoint</span>` : ""].join(" ");

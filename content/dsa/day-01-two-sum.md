@@ -9,6 +9,23 @@ solution: solutions/day-01-two-sum.cpp
 time: O(n)
 space: O(n)
 summary: Trade memory for speed. A hash map turns "search the rest of the array" into one O(1) lookup.
+tags: ["Hash map", "Array"]
+practice:
+  - title: "4Sum II"
+    url: https://leetcode.com/problems/4sum-ii/
+    difficulty: Medium
+    tags: ["Hash map", "Counting"]
+    twist: "Four arrays: hash the sums of the first two, then look up the negated sums of the other two. O(n²) instead of O(n⁴)."
+  - title: "Longest Consecutive Sequence"
+    url: https://leetcode.com/problems/longest-consecutive-sequence/
+    difficulty: Medium
+    tags: ["Hash set", "Array"]
+    twist: "O(n) without sorting: only start counting at numbers whose predecessor isn't in the set."
+  - title: "Count Number of Bad Pairs"
+    url: https://leetcode.com/problems/count-number-of-bad-pairs/
+    difficulty: Medium
+    tags: ["Hash map", "Math", "Counting"]
+    twist: "Rewrite the condition as nums[i] − i == nums[j] − j, then count good pairs and subtract from the total."
 ---
 
 ## The problem in one line

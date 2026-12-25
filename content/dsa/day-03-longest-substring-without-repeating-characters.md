@@ -9,6 +9,23 @@ solution: solutions/day-03-longest-substring-without-repeating-characters.cpp
 time: O(n)
 space: O(1) (128-slot table)
 summary: Keep a window with no repeats. When a repeat arrives, jump the left edge past the character's last position.
+tags: ["Sliding window", "Hash map", "String"]
+practice:
+  - title: "Longest Repeating Character Replacement"
+    url: https://leetcode.com/problems/longest-repeating-character-replacement/
+    difficulty: Medium
+    tags: ["Sliding window", "Counting"]
+    twist: "The window is valid while length − maxFreq ≤ k. maxFreq never needs to decrease."
+  - title: "Max Consecutive Ones III"
+    url: https://leetcode.com/problems/max-consecutive-ones-iii/
+    difficulty: Medium
+    tags: ["Sliding window", "Array"]
+    twist: "Rephrase it as the longest window with at most k zeros."
+  - title: "Subarrays with K Different Integers"
+    url: https://leetcode.com/problems/subarrays-with-k-different-integers/
+    difficulty: Hard
+    tags: ["Sliding window", "Hash map", "Counting"]
+    twist: "Exactly k is hard to slide, so count atMost(k) − atMost(k − 1)."
 ---
 
 ## The problem in one line

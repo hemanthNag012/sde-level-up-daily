@@ -9,6 +9,23 @@ solution: solutions/day-04-product-of-array-except-self.cpp
 time: O(n)
 space: O(1) extra
 summary: Everything except i = (everything left of i) × (everything right of i). Two passes, no division.
+tags: ["Prefix product", "Array"]
+practice:
+  - title: "Maximum Product Subarray"
+    url: https://leetcode.com/problems/maximum-product-subarray/
+    difficulty: Medium
+    tags: ["Dynamic programming", "Array"]
+    twist: "Track both the max and the min product ending here, because a negative number swaps them."
+  - title: "Candy"
+    url: https://leetcode.com/problems/candy/
+    difficulty: Hard
+    tags: ["Greedy", "Two-pass", "Array"]
+    twist: "A left-to-right pass, then a right-to-left pass, taking the max. Same shape as prefix and suffix."
+  - title: "Range Sum Query 2D - Immutable"
+    url: https://leetcode.com/problems/range-sum-query-2d-immutable/
+    difficulty: Medium
+    tags: ["Prefix sum", "Matrix", "Design"]
+    twist: "2D prefix sums with inclusion–exclusion. Get the off-by-one padding right."
 ---
 
 ## The problem in one line

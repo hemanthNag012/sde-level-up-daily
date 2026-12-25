@@ -9,6 +9,23 @@ solution: solutions/day-05-search-in-rotated-sorted-array.cpp
 time: O(log n)
 space: O(1)
 summary: At every mid, at least one half is sorted. Check if the target lies in that half's range, and throw away the other half.
+tags: ["Binary search", "Array"]
+practice:
+  - title: "Find Minimum in Rotated Sorted Array"
+    url: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+    difficulty: Medium
+    tags: ["Binary search", "Array"]
+    twist: "Compare nums[mid] with nums[hi], not nums[lo]. Explain why."
+  - title: "Search in Rotated Sorted Array II"
+    url: https://leetcode.com/problems/search-in-rotated-sorted-array-ii/
+    difficulty: Medium
+    tags: ["Binary search", "Array"]
+    twist: "With duplicates you can't tell which half is sorted when the ends equal mid. Shrink both ends."
+  - title: "Find Peak Element"
+    url: https://leetcode.com/problems/find-peak-element/
+    difficulty: Medium
+    tags: ["Binary search", "Array"]
+    twist: "Not sorted at all: move toward the rising neighbour, because a peak must exist on that side."
 ---
 
 ## The problem in one line

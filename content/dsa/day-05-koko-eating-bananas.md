@@ -9,6 +9,23 @@ solution: solutions/day-05-koko-eating-bananas.cpp
 time: O(n log M)
 space: O(1)
 summary: Don't search the array, search the answer. "Can she finish at speed k?" flips from no to yes exactly once, so binary search for the flip.
+tags: ["Binary search", "Array"]
+practice:
+  - title: "Capacity To Ship Packages Within D Days"
+    url: https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/
+    difficulty: Medium
+    tags: ["Binary search", "Greedy", "Array"]
+    twist: "The range is [max(w), sum(w)], and the check is a greedy count of days."
+  - title: "Minimum Number of Days to Make m Bouquets"
+    url: https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/
+    difficulty: Medium
+    tags: ["Binary search", "Array"]
+    twist: "Binary search on the day. The check counts runs of adjacent bloomed flowers. Return −1 early if m·k > n."
+  - title: "Split Array Largest Sum"
+    url: https://leetcode.com/problems/split-array-largest-sum/
+    difficulty: Hard
+    tags: ["Binary search", "Greedy", "Dynamic programming"]
+    twist: "Minimise the maximum: search on the answer, and the check is greedy splitting. Compare with the DP solution."
 ---
 
 ## The problem in one line

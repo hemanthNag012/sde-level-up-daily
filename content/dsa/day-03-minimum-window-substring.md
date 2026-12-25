@@ -9,6 +9,23 @@ solution: solutions/day-03-minimum-window-substring.cpp
 time: O(|s| + |t|)
 space: O(1) (128-slot table)
 summary: Expand right until the window covers t, then shrink left as far as it stays valid. The "missing" counter makes the validity check O(1).
+tags: ["Sliding window", "Hash map", "String"]
+practice:
+  - title: "Permutation in String"
+    url: https://leetcode.com/problems/permutation-in-string/
+    difficulty: Medium
+    tags: ["Sliding window", "Counting"]
+    twist: "A fixed-size window of length |s1|, with the same need/missing ledger."
+  - title: "Replace the Substring for Balanced String"
+    url: https://leetcode.com/problems/replace-the-substring-for-balanced-string/
+    difficulty: Medium
+    tags: ["Sliding window", "Counting"]
+    twist: "Find the shortest window where the counts outside it are all ≤ n/4. The condition is on what's outside the window."
+  - title: "Shortest Subarray with Sum at Least K"
+    url: https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/
+    difficulty: Hard
+    tags: ["Monotonic deque", "Prefix sum"]
+    twist: "Negatives break the sliding window. Use prefix sums with a monotonic deque instead."
 ---
 
 ## The problem in one line

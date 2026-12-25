@@ -9,6 +9,23 @@ solution: solutions/day-02-container-with-most-water.cpp
 time: O(n)
 space: O(1)
 summary: Start with the widest container and always move the shorter wall, the only move that could ever find a bigger area.
+tags: ["Two pointers", "Greedy", "Array"]
+practice:
+  - title: "Trapping Rain Water"
+    url: https://leetcode.com/problems/trapping-rain-water/
+    difficulty: Hard
+    tags: ["Two pointers", "Prefix max", "Array"]
+    twist: "Water above each bar is min(leftMax, rightMax) − height. Move the side with the smaller max."
+  - title: "Boats to Save People"
+    url: https://leetcode.com/problems/boats-to-save-people/
+    difficulty: Medium
+    tags: ["Two pointers", "Greedy", "Sorting"]
+    twist: "Sort, then always try to pair the heaviest person with the lightest. Prove why that greedy is safe."
+  - title: "Sort Colors"
+    url: https://leetcode.com/problems/sort-colors/
+    difficulty: Medium
+    tags: ["Three pointers", "Array"]
+    twist: "Dutch national flag: three pointers in one pass, and don't advance mid after swapping with high."
 ---
 
 ## The problem in one line
