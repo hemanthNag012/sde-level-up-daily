@@ -1,0 +1,820 @@
+{
+  "title": "45-day SDE 2 interview prep",
+  "start": "2026-12-21",
+  "timezone": "Asia/Kolkata",
+  "phases": [
+    {
+      "n": 1,
+      "name": "Core patterns and design fundamentals",
+      "days": "1–15"
+    },
+    {
+      "n": 2,
+      "name": "Graphs, DP and real-world designs",
+      "days": "16–30"
+    },
+    {
+      "n": 3,
+      "name": "Mocks, AI system design and polish",
+      "days": "31–45"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-21",
+      "weekday": "Mon",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Arrays + hashing: Two Sum, Group Anagrams",
+      "pattern": "Arrays + hashing",
+      "problems": [
+        {
+          "title": "Two Sum",
+          "url": "https://leetcode.com/problems/two-sum/"
+        },
+        {
+          "title": "Group Anagrams",
+          "url": "https://leetcode.com/problems/group-anagrams/"
+        }
+      ],
+      "design": "The interview framework: requirements, estimates, API, high-level design, deep dive",
+      "ai": "LLM basics: tokens, context window, temperature"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-22",
+      "weekday": "Tue",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Two pointers: 3Sum, Container With Most Water",
+      "pattern": "Two pointers",
+      "problems": [
+        {
+          "title": "3Sum",
+          "url": "https://leetcode.com/problems/3sum/"
+        },
+        {
+          "title": "Container With Most Water",
+          "url": "https://leetcode.com/problems/container-with-most-water/"
+        }
+      ],
+      "design": "Scaling: vertical vs horizontal, load balancers, stateless services",
+      "ai": "Embeddings and cosine similarity"
+    },
+    {
+      "day": 3,
+      "date": "2026-12-23",
+      "weekday": "Wed",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Sliding window: Longest Substring Without Repeating Characters, Minimum Window Substring",
+      "pattern": "Sliding window",
+      "problems": [
+        {
+          "title": "Longest Substring Without Repeating Characters",
+          "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+        },
+        {
+          "title": "Minimum Window Substring",
+          "url": "https://leetcode.com/problems/minimum-window-substring/"
+        }
+      ],
+      "design": "Caching: cache-aside, write-through, eviction, Redis, cache compression",
+      "ai": "Prompt patterns: few-shot, structured output"
+    },
+    {
+      "day": 4,
+      "date": "2026-12-24",
+      "weekday": "Thu",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Prefix sum: Subarray Sum Equals K, Product of Array Except Self",
+      "pattern": "Prefix sum",
+      "problems": [
+        {
+          "title": "Subarray Sum Equals K",
+          "url": "https://leetcode.com/problems/subarray-sum-equals-k/"
+        },
+        {
+          "title": "Product of Array Except Self",
+          "url": "https://leetcode.com/problems/product-of-array-except-self/"
+        }
+      ],
+      "design": "Databases: SQL vs NoSQL, indexes, B-trees vs LSM",
+      "ai": "Pattern notebook"
+    },
+    {
+      "day": 5,
+      "date": "2026-12-25",
+      "weekday": "Fri",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Binary search, including searching on the answer: Search in Rotated Sorted Array, Koko Eating Bananas",
+      "pattern": "Binary search, including searching on the answer",
+      "problems": [
+        {
+          "title": "Search in Rotated Sorted Array",
+          "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+        },
+        {
+          "title": "Koko Eating Bananas",
+          "url": "https://leetcode.com/problems/koko-eating-bananas/"
+        }
+      ],
+      "design": "Replication, sharding, consistent hashing",
+      "ai": "RAG end to end: ingest, chunk, embed, retrieve, generate"
+    },
+    {
+      "day": 6,
+      "date": "2026-12-26",
+      "weekday": "Sat",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Monotonic stack: Daily Temperatures, Largest Rectangle in Histogram",
+      "pattern": "Monotonic stack",
+      "problems": [
+        {
+          "title": "Daily Temperatures",
+          "url": "https://leetcode.com/problems/daily-temperatures/"
+        },
+        {
+          "title": "Largest Rectangle in Histogram",
+          "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+        }
+      ],
+      "design": "CAP, consistency models, quorum",
+      "ai": "Chunking strategies and their trade-offs"
+    },
+    {
+      "day": 7,
+      "date": "2026-12-27",
+      "weekday": "Sun",
+      "phase": 1,
+      "review": true,
+      "checkpoint": false,
+      "dsa": "Review: re-solve the 3 hardest of the week cold",
+      "pattern": "Review: re-solve the 3 hardest of the week cold",
+      "problems": [],
+      "design": "Redo Day 1 framework on “design Pastebin”",
+      "ai": "Update the notebook"
+    },
+    {
+      "day": 8,
+      "date": "2026-12-28",
+      "weekday": "Mon",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Linked list: Reorder List, LRU Cache",
+      "pattern": "Linked list",
+      "problems": [
+        {
+          "title": "Reorder List",
+          "url": "https://leetcode.com/problems/reorder-list/"
+        },
+        {
+          "title": "LRU Cache",
+          "url": "https://leetcode.com/problems/lru-cache/"
+        }
+      ],
+      "design": "Queues and async: Kafka, SQS, retries, DLQ",
+      "ai": "Tool and function calling"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-29",
+      "weekday": "Tue",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Tree DFS: Diameter of Binary Tree, Lowest Common Ancestor of a Binary Tree",
+      "pattern": "Tree DFS",
+      "problems": [
+        {
+          "title": "Diameter of Binary Tree",
+          "url": "https://leetcode.com/problems/diameter-of-binary-tree/"
+        },
+        {
+          "title": "Lowest Common Ancestor of a Binary Tree",
+          "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+        }
+      ],
+      "design": "Rate limiting: token bucket, sliding window log",
+      "ai": "MCP: servers, tools, resources"
+    },
+    {
+      "day": 10,
+      "date": "2026-12-30",
+      "weekday": "Wed",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Tree BFS + BST: Binary Tree Right Side View, Validate BST",
+      "pattern": "Tree BFS + BST",
+      "problems": [
+        {
+          "title": "Binary Tree Right Side View",
+          "url": "https://leetcode.com/problems/binary-tree-right-side-view/"
+        },
+        {
+          "title": "Validate BST",
+          "url": "https://leetcode.com/problems/validate-binary-search-tree/"
+        }
+      ],
+      "design": "Case study: URL shortener",
+      "ai": "Pattern notebook"
+    },
+    {
+      "day": 11,
+      "date": "2026-12-31",
+      "weekday": "Thu",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Heap / top-K: Kth Largest Element, Merge K Sorted Lists",
+      "pattern": "Heap / top-K",
+      "problems": [
+        {
+          "title": "Kth Largest Element",
+          "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+        },
+        {
+          "title": "Merge K Sorted Lists",
+          "url": "https://leetcode.com/problems/merge-k-sorted-lists/"
+        }
+      ],
+      "design": "API design: REST vs GraphQL, pagination, idempotency keys",
+      "ai": "Agents: the ReAct loop"
+    },
+    {
+      "day": 12,
+      "date": "2027-01-01",
+      "weekday": "Fri",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Intervals + greedy: Merge Intervals, Non-overlapping Intervals",
+      "pattern": "Intervals + greedy",
+      "problems": [
+        {
+          "title": "Merge Intervals",
+          "url": "https://leetcode.com/problems/merge-intervals/"
+        },
+        {
+          "title": "Non-overlapping Intervals",
+          "url": "https://leetcode.com/problems/non-overlapping-intervals/"
+        }
+      ],
+      "design": "CDN, blob storage, presigned URLs",
+      "ai": "LLM evaluation: golden sets, LLM-as-judge"
+    },
+    {
+      "day": 13,
+      "date": "2027-01-02",
+      "weekday": "Sat",
+      "phase": 1,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Backtracking: Subsets, Combination Sum, Word Search",
+      "pattern": "Backtracking",
+      "problems": [
+        {
+          "title": "Subsets",
+          "url": "https://leetcode.com/problems/subsets/"
+        },
+        {
+          "title": "Combination Sum",
+          "url": "https://leetcode.com/problems/combination-sum/"
+        },
+        {
+          "title": "Word Search",
+          "url": "https://leetcode.com/problems/word-search/"
+        }
+      ],
+      "design": "Case study: distributed rate limiter",
+      "ai": "Pattern notebook"
+    },
+    {
+      "day": 14,
+      "date": "2027-01-03",
+      "weekday": "Sun",
+      "phase": 1,
+      "review": true,
+      "checkpoint": false,
+      "dsa": "Review: re-solve 3 problems cold",
+      "pattern": "Review: re-solve 3 problems cold",
+      "problems": [],
+      "design": "Redo the URL shortener in 35 min",
+      "ai": "Update the notebook"
+    },
+    {
+      "day": 15,
+      "date": "2027-01-04",
+      "weekday": "Mon",
+      "phase": 1,
+      "review": false,
+      "checkpoint": true,
+      "dsa": "Checkpoint: 2 unseen mediums in 50 min, out loud",
+      "pattern": "Checkpoint: 2 unseen mediums in 50 min, out loud",
+      "problems": [],
+      "design": "Case study: notification system",
+      "ai": "Score yourself (below)"
+    },
+    {
+      "day": 16,
+      "date": "2027-01-05",
+      "weekday": "Tue",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Graph BFS/DFS on grids: Number of Islands, Rotting Oranges",
+      "pattern": "Graph BFS/DFS on grids",
+      "problems": [
+        {
+          "title": "Number of Islands",
+          "url": "https://leetcode.com/problems/number-of-islands/"
+        },
+        {
+          "title": "Rotting Oranges",
+          "url": "https://leetcode.com/problems/rotting-oranges/"
+        }
+      ],
+      "design": "Case study: news feed (fan-out on write vs read)",
+      "ai": "LLM serving: latency, streaming, batching"
+    },
+    {
+      "day": 17,
+      "date": "2027-01-06",
+      "weekday": "Wed",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Topological sort: Course Schedule II, Alien Dictionary (free on NeetCode, premium on LeetCode)",
+      "pattern": "Topological sort",
+      "problems": [
+        {
+          "title": "Course Schedule II",
+          "url": "https://leetcode.com/problems/course-schedule-ii/"
+        },
+        {
+          "title": "Alien Dictionary",
+          "url": "https://neetcode.io/problems/foreign-dictionary"
+        }
+      ],
+      "design": "Case study: chat app (WebSockets, presence, delivery receipts)",
+      "ai": "Semantic caching for LLM calls"
+    },
+    {
+      "day": 18,
+      "date": "2027-01-07",
+      "weekday": "Thu",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Union-Find: Redundant Connection, Accounts Merge",
+      "pattern": "Union-Find",
+      "problems": [
+        {
+          "title": "Redundant Connection",
+          "url": "https://leetcode.com/problems/redundant-connection/"
+        },
+        {
+          "title": "Accounts Merge",
+          "url": "https://leetcode.com/problems/accounts-merge/"
+        }
+      ],
+      "design": "Case study: distributed cache",
+      "ai": "Guardrails, PII redaction, HIPAA-style constraints"
+    },
+    {
+      "day": 19,
+      "date": "2027-01-08",
+      "weekday": "Fri",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Shortest path: Network Delay Time, Cheapest Flights Within K Stops",
+      "pattern": "Shortest path",
+      "problems": [
+        {
+          "title": "Network Delay Time",
+          "url": "https://leetcode.com/problems/network-delay-time/"
+        },
+        {
+          "title": "Cheapest Flights Within K Stops",
+          "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+        }
+      ],
+      "design": "Fintech case study: payment system (idempotency, ledger, double-entry, reconciliation)",
+      "ai": "Pattern notebook"
+    },
+    {
+      "day": 20,
+      "date": "2027-01-09",
+      "weekday": "Sat",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "1D DP: House Robber, Coin Change",
+      "pattern": "1D DP",
+      "problems": [
+        {
+          "title": "House Robber",
+          "url": "https://leetcode.com/problems/house-robber/"
+        },
+        {
+          "title": "Coin Change",
+          "url": "https://leetcode.com/problems/coin-change/"
+        }
+      ],
+      "design": "LLD: parking lot (classes, SOLID, patterns)",
+      "ai": "Vector DBs: HNSW and approximate nearest neighbour"
+    },
+    {
+      "day": 21,
+      "date": "2027-01-10",
+      "weekday": "Sun",
+      "phase": 2,
+      "review": true,
+      "checkpoint": false,
+      "dsa": "Review: re-solve 3 cold",
+      "pattern": "Review: re-solve 3 cold",
+      "problems": [],
+      "design": "Redo the payment system in 35 min",
+      "ai": "Update the notebook"
+    },
+    {
+      "day": 22,
+      "date": "2027-01-11",
+      "weekday": "Mon",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "1D DP II: Longest Increasing Subsequence, Word Break",
+      "pattern": "1D DP II",
+      "problems": [
+        {
+          "title": "Longest Increasing Subsequence",
+          "url": "https://leetcode.com/problems/longest-increasing-subsequence/"
+        },
+        {
+          "title": "Word Break",
+          "url": "https://leetcode.com/problems/word-break/"
+        }
+      ],
+      "design": "Case study: video streaming (chunking, transcoding, CDN)",
+      "ai": "Hybrid search + reranking"
+    },
+    {
+      "day": 23,
+      "date": "2027-01-12",
+      "weekday": "Tue",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "2D DP: Longest Common Subsequence, Edit Distance",
+      "pattern": "2D DP",
+      "problems": [
+        {
+          "title": "Longest Common Subsequence",
+          "url": "https://leetcode.com/problems/longest-common-subsequence/"
+        },
+        {
+          "title": "Edit Distance",
+          "url": "https://leetcode.com/problems/edit-distance/"
+        }
+      ],
+      "design": "Case study: search autocomplete",
+      "ai": "Fine-tuning vs RAG vs prompting: when to use each"
+    },
+    {
+      "day": 24,
+      "date": "2027-01-13",
+      "weekday": "Wed",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Knapsack / grid DP: Partition Equal Subset Sum, Unique Paths II",
+      "pattern": "Knapsack / grid DP",
+      "problems": [
+        {
+          "title": "Partition Equal Subset Sum",
+          "url": "https://leetcode.com/problems/partition-equal-subset-sum/"
+        },
+        {
+          "title": "Unique Paths II",
+          "url": "https://leetcode.com/problems/unique-paths-ii/"
+        }
+      ],
+      "design": "LLD: LRU cache and rate limiter as OOP code",
+      "ai": "Agent memory and multi-agent orchestration"
+    },
+    {
+      "day": 25,
+      "date": "2027-01-14",
+      "weekday": "Thu",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Trie: Implement Trie, Word Search II",
+      "pattern": "Trie",
+      "problems": [
+        {
+          "title": "Implement Trie",
+          "url": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+        },
+        {
+          "title": "Word Search II",
+          "url": "https://leetcode.com/problems/word-search-ii/"
+        }
+      ],
+      "design": "Case study: ride-hailing (geohash, quadtree, matching)",
+      "ai": "Observability for LLM apps: traces, cost, drift"
+    },
+    {
+      "day": 26,
+      "date": "2027-01-15",
+      "weekday": "Fri",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Bits + math: Single Number, Counting Bits, then 1 hard of your choice",
+      "pattern": "Bits + math",
+      "problems": [
+        {
+          "title": "Single Number",
+          "url": "https://leetcode.com/problems/single-number/"
+        },
+        {
+          "title": "Counting Bits",
+          "url": "https://leetcode.com/problems/counting-bits/"
+        }
+      ],
+      "design": "Healthcare case study: appointment scheduling across providers (double-booking, locks, slots)",
+      "ai": "Pattern notebook"
+    },
+    {
+      "day": 27,
+      "date": "2027-01-16",
+      "weekday": "Sat",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Monotonic deque + two heaps: Sliding Window Maximum, Find Median from Data Stream",
+      "pattern": "Monotonic deque + two heaps",
+      "problems": [
+        {
+          "title": "Sliding Window Maximum",
+          "url": "https://leetcode.com/problems/sliding-window-maximum/"
+        },
+        {
+          "title": "Find Median from Data Stream",
+          "url": "https://leetcode.com/problems/find-median-from-data-stream/"
+        }
+      ],
+      "design": "Case study: distributed job scheduler",
+      "ai": "Token and cost optimization"
+    },
+    {
+      "day": 28,
+      "date": "2027-01-17",
+      "weekday": "Sun",
+      "phase": 2,
+      "review": true,
+      "checkpoint": false,
+      "dsa": "Review: re-solve 3 cold",
+      "pattern": "Review: re-solve 3 cold",
+      "problems": [],
+      "design": "Redo the chat app in 35 min",
+      "ai": "Update the notebook"
+    },
+    {
+      "day": 29,
+      "date": "2027-01-18",
+      "weekday": "Mon",
+      "phase": 2,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Timed set: 2 unseen mediums in 50 min",
+      "pattern": "Timed set: 2 unseen mediums in 50 min",
+      "problems": [],
+      "design": "Case study: GraphQL gateway (federation, auth, caching)",
+      "ai": "Agentic AI: explain one project end to end"
+    },
+    {
+      "day": 30,
+      "date": "2027-01-19",
+      "weekday": "Tue",
+      "phase": 2,
+      "review": false,
+      "checkpoint": true,
+      "dsa": "Checkpoint: redo your 2 weakest patterns",
+      "pattern": "Checkpoint: redo your 2 weakest patterns",
+      "problems": [],
+      "design": "Case study: collaborative doc editor (OT vs CRDT)",
+      "ai": "Score yourself"
+    },
+    {
+      "day": 31,
+      "date": "2027-01-20",
+      "weekday": "Wed",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Mock DSA round: 2 problems, 45 min, with a peer or interviewing.io",
+      "pattern": "Mock DSA round: 2 problems, 45 min, with a peer or interviewing.io",
+      "problems": [],
+      "design": "AI design: RAG assistant over medical documents (citations, PII, eval)",
+      "ai": "Behavioral: write 6 STAR stories"
+    },
+    {
+      "day": 32,
+      "date": "2027-01-21",
+      "weekday": "Thu",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Company-tagged: top problems for target #1",
+      "pattern": "Company-tagged: top problems for target #1",
+      "problems": [],
+      "design": "AI design: support agent with tools and human handoff",
+      "ai": "STAR: conflict and failure stories"
+    },
+    {
+      "day": 33,
+      "date": "2027-01-22",
+      "weekday": "Fri",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Company-tagged: target #2",
+      "pattern": "Company-tagged: target #2",
+      "problems": [],
+      "design": "Mock design round: 45 min, timed",
+      "ai": "STAR: ownership and impact stories"
+    },
+    {
+      "day": 34,
+      "date": "2027-01-23",
+      "weekday": "Sat",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Mock DSA round",
+      "pattern": "Mock DSA round",
+      "problems": [],
+      "design": "AI design: LLM gateway (routing, rate limits, fallback, caching)",
+      "ai": "Leadership principles (Amazon)"
+    },
+    {
+      "day": 35,
+      "date": "2027-01-24",
+      "weekday": "Sun",
+      "phase": 3,
+      "review": true,
+      "checkpoint": false,
+      "dsa": "Review: re-solve the 5 problems you failed most",
+      "pattern": "Review: re-solve the 5 problems you failed most",
+      "problems": [],
+      "design": "Review your two weakest designs",
+      "ai": "Update the notebook"
+    },
+    {
+      "day": 36,
+      "date": "2027-01-25",
+      "weekday": "Mon",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Hards in your strongest patterns: 1 hard, 1 medium",
+      "pattern": "Hards in your strongest patterns: 1 hard, 1 medium",
+      "problems": [],
+      "design": "Mock design: fintech fraud detection pipeline",
+      "ai": "“Tell me about yourself” in 90 seconds"
+    },
+    {
+      "day": 37,
+      "date": "2027-01-26",
+      "weekday": "Tue",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Company-tagged: target #3",
+      "pattern": "Company-tagged: target #3",
+      "problems": [],
+      "design": "AI design: code-review / security-reviewer agent",
+      "ai": "Questions to ask the interviewer"
+    },
+    {
+      "day": 38,
+      "date": "2027-01-27",
+      "weekday": "Wed",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Mock DSA round",
+      "pattern": "Mock DSA round",
+      "problems": [],
+      "design": "Mock design: something new to you",
+      "ai": "Behavioral mock"
+    },
+    {
+      "day": 39,
+      "date": "2027-01-28",
+      "weekday": "Thu",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Weakest pattern: 2 problems",
+      "pattern": "Weakest pattern: 2 problems",
+      "problems": [],
+      "design": "LLD: elevator or library system, as code",
+      "ai": "STAR polish"
+    },
+    {
+      "day": 40,
+      "date": "2027-01-29",
+      "weekday": "Fri",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Mock DSA round",
+      "pattern": "Mock DSA round",
+      "problems": [],
+      "design": "AI design: evaluation platform for prompts and agents",
+      "ai": "Explain one AI system as a 5-minute deep dive"
+    },
+    {
+      "day": 41,
+      "date": "2027-01-30",
+      "weekday": "Sat",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Company-tagged: target #1, second pass",
+      "pattern": "Company-tagged: target #1, second pass",
+      "problems": [],
+      "design": "Mock design: healthcare claims processing",
+      "ai": "Behavioral mock"
+    },
+    {
+      "day": 42,
+      "date": "2027-01-31",
+      "weekday": "Sun",
+      "phase": 3,
+      "review": true,
+      "checkpoint": false,
+      "dsa": "Full mock loop: DSA + design + behavioral, back to back",
+      "pattern": "Full mock loop: DSA + design + behavioral, back to back",
+      "problems": [],
+      "design": "",
+      "ai": ""
+    },
+    {
+      "day": 43,
+      "date": "2027-02-01",
+      "weekday": "Mon",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Light: re-solve 4 notebook favourites",
+      "pattern": "Light: re-solve 4 notebook favourites",
+      "problems": [],
+      "design": "Skim all design one-pagers",
+      "ai": "Rest early"
+    },
+    {
+      "day": 44,
+      "date": "2027-02-02",
+      "weekday": "Tue",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Mock DSA round",
+      "pattern": "Mock DSA round",
+      "problems": [],
+      "design": "Mock AI design",
+      "ai": "Final STAR read-through"
+    },
+    {
+      "day": 45,
+      "date": "2027-02-03",
+      "weekday": "Wed",
+      "phase": 3,
+      "review": false,
+      "checkpoint": false,
+      "dsa": "Light: 2 easy warm-ups only",
+      "pattern": "Light: 2 easy warm-ups only",
+      "problems": [],
+      "design": "Re-read the framework",
+      "ai": "Plan your applications and referrals"
+    }
+  ]
+}

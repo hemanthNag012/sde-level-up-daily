@@ -1,0 +1,21 @@
+{
+  "name": "sde-level-up-daily",
+  "version": "1.0.0",
+  "description": "Daily DSA solutions in C++ plus system design and AI notes, published with GitHub Pages.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "bash tests/run.sh",
+    "preview": "npm run build && npx --yes serve dist"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.4",
+    "mermaid": "^13.0.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
