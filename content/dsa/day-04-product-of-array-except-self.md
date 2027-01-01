@@ -90,6 +90,33 @@ flowchart TB
 - **Time O(n):** two passes.
 - **Space O(1) extra:** only `left` and `right` besides the output array.
 
+## Optional: one loop instead of two
+
+*Not needed for the interview. Write the two-pass version above; this is for the "can you do it in one loop?" follow-up.*
+
+Do you always need two loops? Conceptually yes: every index needs information from **both** sides, so something has to sweep forward and something has to sweep backward. But the two sweeps can run **at the same time** in one loop: `i` walks in from the left, `j = n − 1 − i` walks in from the right.
+
+```cpp
+vector<int> productExceptSelf(vector<int>& nums) {
+    int n = nums.size();
+    vector<int> ans(n, 1);
+    int left = 1, right = 1;
+    for (int i = 0; i < n; i++) {
+        int j = n - 1 - i;
+        ans[i] *= left;   left  *= nums[i];   // left sweep
+        ans[j] *= right;  right *= nums[j];   // right sweep
+    }
+    return ans;
+}
+```
+
+- **Why it works:** `ans` starts as all 1s, and every index gets multiplied exactly twice, once by its left product (when `i` reaches it) and once by its right product (when `j` reaches it). Multiplication is order-independent, so it doesn't matter which comes first.
+- **Same rule as before:** use the running value first, then update it, in both halves of the loop.
+- **Same complexity:** O(n) time, O(1) extra space. It does exactly the same number of multiplications as two loops, so it isn't faster.
+- **The stepping stone:** before the O(1) version, the most natural version has separate `startProduct[]` and `endProduct[]` arrays (O(n) extra space). It's a fine first answer to say out loud before optimizing.
+
+> **What to say:** "This can be folded into one loop with two pointers, but it's the same O(n) work and the two-pass version is clearer, so I'd keep that."
+
 ## Edge cases and traps
 
 - Two elements `[a, b]` → `[b, a]`.
